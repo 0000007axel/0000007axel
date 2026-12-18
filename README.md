@@ -46,6 +46,8 @@ Linux native, living in the terminal, and i use Neovim btw.
   <img src="leetcode.svg" width="680" alt="LeetCode Stats">
 </p>
 
+<img src="koi/koi.gif" width="256" alt="My koi" />
+
 <br>
 <br>
 <br>
