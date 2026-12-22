@@ -46,7 +46,12 @@ Linux native, living in the terminal, and i use Neovim btw.
   <img src="leetcode.svg" width="680" alt="LeetCode Stats">
 </p>
 
-<img src="koi/koi.gif" width="256" alt="My koi" />
+<p align="center">
+  <img src="koi/koi.gif" width="256" alt="My koi" />
+  <a href="https://github.com/egorthinks/git-bonsai">
+    <img src="https://raw.githubusercontent.com/egorthinks/git-bonsai/main/assets/bonsai-growth.gif" width="384" alt="git-bonsai" />
+  </a>
+</p>
 
 <br>
 <br>
