@@ -48,9 +48,6 @@ Linux native, living in the terminal, and i use Neovim btw.
 
 <p align="center">
   <img src="koi/koi.gif" width="256" alt="My koi" />
-  <a href="https://github.com/egorthinks/git-bonsai">
-    <img src="https://raw.githubusercontent.com/egorthinks/git-bonsai/main/assets/bonsai-growth.gif" width="197" alt="git-bonsai" />
-  </a>
 </p>
 
 <br>
@@ -58,5 +55,5 @@ Linux native, living in the terminal, and i use Neovim btw.
 <br>
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Noto+Serif+JP&duration=4000&color=AAAAAA&vCenter=true&width=385&height=30&lines=s+t+u+d+y+i+n+g;%5B%CB%88st%CA%8Cdi%C9%AA%C5%8B%5D" alt="Typing SVG" /></a>
 
-- **I'm working on**: improving my skills in data structures and algorithms, maintaining focus
-- **I'm learning**: C, C++, Python, Vim motions
+- **I'm working on**: improving my skills in data structures and algorithms, working out, my first SFF pc
+- **I'm learning**: C, Rust, Python, RAG and Deep Learning, systems and networking,Vim motions
