@@ -40,9 +40,6 @@ Linux native, living in the terminal, and i use Neovim btw.
 <p align="center">
   <img src="koi/koi.gif" width="256" alt="My koi" />
 </p>
-
-<br>
-<br>
 <br>
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Noto+Serif+JP&duration=4000&color=AAAAAA&vCenter=true&width=385&height=30&lines=l+e+e+t+c+o+d+e;%5Bli%CB%90tko%CA%8Ad%5D" alt="Typing SVG" /></a>
 <p align="center">
